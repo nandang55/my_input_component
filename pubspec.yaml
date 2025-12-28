@@ -1,7 +1,8 @@
 name: my_input_component
-description: "A new Flutter plugin project."
+description: "A Flutter package providing customizable input components for various data types."
 version: 1.0.2
-homepage: "my_input_component"
+homepage: https://github.com/nandanghermawan21/my_input_component
+repository: https://github.com/nandanghermawan21/my_input_component
 
 environment:
   sdk: ^3.7.0
@@ -19,7 +20,3 @@ dev_dependencies:
     sdk: flutter
 
 flutter:
-  plugin:
-    platforms:
-      some_platform:
-        pluginClass: somePluginClass
